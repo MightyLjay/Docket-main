@@ -11,7 +11,7 @@ Mode: Operate. The board is the whole app: one screen, one side panel, one card 
 
 Audience and job: interviewers checking front-end engineering in a few minutes, and people keeping a private task board. The job is to add, edit, move and find cards, and to check that nothing is lost offline or across tabs.
 
-Constraints: plain HTML, CSS and JS modules, no dependencies, no third-party requests, served from a sub-path (/Docket/). WCAG 2.2 AA. Drag and drop by keyboard, pointer and touch.
+Constraints: plain HTML, CSS and JS modules, no dependencies, no third-party requests, served from a sub-path (/Docket-main/). WCAG 2.2 AA. Drag and drop by keyboard, pointer and touch.
 
 Memorable moment: move a card in one tab and the other tab's column count flips like a station board, while the change lands in the journal.
 

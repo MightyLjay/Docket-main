@@ -2,7 +2,7 @@
 
 A kanban board that works with no connection and no account, styled like a station departures board. Every change is saved in your browser as you make it, open tabs stay in step with each other, and an Under the hood panel shows what is stored, what is cached, how many tabs are open and a journal of every change.
 
-**Live:** https://mightyljay.github.io/Docket/
+**Live:** https://mightyljay.github.io/Docket-main/
 
 <p><img src="docs/board.webp" width="960" height="825" alt="Docket on a laptop: To do and Doing columns with split-flap counts of 04 and 01, and the Under the hood panel open on its journal of the last four changes, each with its time and the tab that made it."></p>
 <p><img src="docs/phone.webp" width="270" height="550" alt="Docket on a phone: a switcher with counts for To do, Doing and Done above the To do column and its four cards."> <img src="docs/time-travel-phone.webp" width="270" height="550" alt="The time bar on a phone, stepped back to step 2 of 5, with Restore this version and Back to now."></p>
@@ -26,7 +26,7 @@ npm start
 
 Then open http://localhost:8000/. Use the server rather than opening `index.html` as a file: a service worker only runs on `localhost` or HTTPS, so offline support needs one.
 
-It is live at https://mightyljay.github.io/Docket/, published by GitHub Pages from the `gh-pages` branch. Don't push to that branch by hand: push to `main`, and once the tests pass, CI publishes it to `gh-pages` and the site updates within a minute or two (see [Continuous integration](#continuous-integration)). A `.nojekyll` file tells Pages to serve the files as they are. `404.html` is the page Pages shows for any missing address under `/Docket/`; it pins its links to that folder with a `<base>`, so it only works there, not on `npm start`. Every path in Docket is relative, so it runs from the `/Docket/` sub-folder as it is.
+It is live at https://mightyljay.github.io/Docket-main/, published by GitHub Pages from the `gh-pages` branch. Don't push to that branch by hand: push to `main`, and once the tests pass, CI publishes it to `gh-pages` and the site updates within a minute or two (see [Continuous integration](#continuous-integration)). A `.nojekyll` file tells Pages to serve the files as they are. `404.html` is the page Pages shows for any missing address under `/Docket-main/`; it pins its links to that folder with a `<base>`, so it only works there, not on `npm start`. Every path in Docket is relative, so it runs from the `/Docket-main/` sub-folder as it is.
 
 The sample cards are a short tour:
 

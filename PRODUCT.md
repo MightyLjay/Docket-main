@@ -33,7 +33,7 @@ Because the board is an operation log, Docket can do without a server what other
 
 - Opened from the portfolio, where it is project No. 1, and from the repository's README.
 - A typical evaluation (inferred): open it, add a card, drag it, open a second tab side by side, go offline (developer tools or Wi-Fi off) and reload.
-- Hosted on GitHub Pages at `/Docket/`, so it must work from a sub-path.
+- Hosted on GitHub Pages at `/Docket-main/`, so it must work from a sub-path.
 
 ## Capabilities and Constraints
 
